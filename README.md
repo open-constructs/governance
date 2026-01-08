@@ -52,12 +52,26 @@ The foundation manages the cdk.dev Slack workspace, the primary communication hu
 
 - AWS CDK
 - CDK for Kubernetes (cdk8s)
-- CDK for Terraform (cdktf)
+- CDK Terrain (cdktn)
 - Projen
 
 **Join:** [cdk.dev](https://cdk.dev/)
 
-### 3. CDK Day Conference
+### 3. CDK Terrain (cdktn)
+
+CDK Terrain is a community-driven continuation of the Cloud Development Kit for Terraform (CDKTF). Following HashiCorp's deprecation announcement, the foundation forked CDKTF with HashiCorp's blessing, ensuring the project's future under open governance.
+
+**Key characteristics:**
+- Drop-in replacement for CDKTF with full compatibility
+- Define Terraform infrastructure using TypeScript and Python
+- Synthesizes code into standard Terraform JSON configuration
+- Licensed under Mozilla Public License 2.0 (MPL 2.0)
+- Support for all Terraform providers
+
+**Repository:** [open-constructs/cdk-terrain](https://github.com/open-constructs/cdk-terrain)
+**Slack:** #cdk-terrain on [cdk.dev](https://cdk.dev/)
+
+### 4. CDK Day Conference
 
 CDK Day is a free, fully virtual conference organized annually since September 2020. The event celebrates CDK technologies and showcases innovations from the community.
 
@@ -82,6 +96,7 @@ CDK Day is a free, fully virtual conference organized annually since September 2
 | Project | Description |
 |---------|-------------|
 | [aws-cdk-library](https://github.com/open-constructs/aws-cdk-library) | Community-Driven CDK Construct Library |
+| [cdk-terrain](https://github.com/open-constructs/cdk-terrain) | Community-driven continuation of CDKTF |
 | [cdk-serverless](https://github.com/open-constructs/cdk-serverless) | AWS CDK Serverless Toolsuite |
 | [projen-pipelines](https://github.com/open-constructs/projen-pipelines) | CDK pipelines using projen |
 | [cdk-devops](https://github.com/open-constructs/cdk-devops) | DevOps-focused CDK constructs |
@@ -139,7 +154,6 @@ Violations of the code of conduct may be reported to the foundation board.
 | General discussion | [cdk.dev Slack](https://cdk.dev/) |
 | Construct library contributions | [GitHub: aws-cdk-library](https://github.com/open-constructs/aws-cdk-library) |
 | CDK Day | [cdkday.com](https://www.cdkday.com/) |
-| Foundation updates | [Twitter/X: @the_real_ocf](https://x.com/the_real_ocf) |
 | Foundation info | [the-ocf.org](https://the-ocf.org/) |
 
 ## Legal Information (THIS WILL CHANGE SOON)
