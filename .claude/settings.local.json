@@ -4,9 +4,9 @@
       "WebFetch(domain:the-ocf.org)",
       "WebFetch(domain:www.open-constructs.org)",
       "WebFetch(domain:github.com)",
-      "WebFetch(domain:openconstructfoundation.org)",
       "WebFetch(domain:www.cdkday.com)",
-      "WebFetch(domain:cdk.dev)"
+      "WebFetch(domain:cdk.dev)",
+      "WebFetch(domain:linkedin.com)"
     ]
   }
 }
