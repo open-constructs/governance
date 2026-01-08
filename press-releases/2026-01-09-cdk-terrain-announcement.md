@@ -45,7 +45,7 @@ A: Yes, CDK Terrain is designed as a drop-in replacement for CDKTF. Existing pro
 
 Q: What Terraform providers will be supported?
 
-A: CDK Terrain will support all Terraform providers through the same pre-built provider packages and provider generation tooling that CDKTF offered. The community will maintain popular provider packages, and users can generate bindings for any Terraform provider. !!TODO!!
+A: CDK Terrain will support all Terraform providers leveraging provider generation tooling that CDKTF offered. An initial set of pre-built provider packages will be published re-using a similar infrastructure to what Hashicorp offered. The community will maintain popular provider packages, and users can generate bindings for any Terraform provider.
 
 Q: What programming languages will be supported?
 
