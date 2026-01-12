@@ -45,7 +45,7 @@ A: Yes, CDK Terrain is designed as a drop-in replacement for CDKTF. Existing pro
 
 Q: What Terraform providers will be supported?
 
-A: CDK Terrain will support all Terraform providers leveraging provider generation tooling that CDKTF offered. An initial set of pre-built provider packages will be published re-using a similar infrastructure to what Hashicorp offered. The community will maintain popular provider packages, and users can generate bindings for any Terraform provider.
+A: CDK Terrain will support all Terraform providers leveraging provider generation tooling that CDKTF offered. An initial set of pre-built provider packages are published re-using a similar infrastructure to what Hashicorp offered. These repositories are managed by the https://github.com/cdktn-io/cdktn-repository-manager. The community will maintain popular provider packages, and users can continue to generate bindings for any Terraform provider.
 
 Q: What programming languages will be supported?
 
@@ -65,7 +65,7 @@ A: Migration will primarily involve updating package names and imports in your p
 
 Q: How can developers contribute to CDK Terrain?
 
-A: Developers can contribute by submitting pull requests, reporting issues, improving documentation, or helping with provider package maintenance. The project welcomes contributions of all sizes. Visit the GitHub repository or join the #cdk-terrain channel on the cdk.dev Slack workspace to get started.
+A: Developers can contribute by joining the community and help realise the project roadmap through collabarative and coordinated efforst. This will be crucial for establishing the new foundations for the CDK Terrain project. Join the #cdk-terrain channel on the cdk.dev Slack workspace to get started.
 
 Q: Where can I find CDK Terrain documentation?
 
@@ -78,6 +78,10 @@ A: Developers can stay updated on CDK Terrain by following the project's GitHub 
 Q: Will HashiCorp be involved in CDK Terrain?
 
 A: HashiCorp has given their blessing for the community to fork CDKTF through this initiative. While HashiCorp is not directly involved in CDK Terrain's ongoing development, the foundation appreciates their support in enabling this community-driven continuation.
+
+Q: What is the TerraConstructs/terraform-cdk Fork?
+
+A: The TerraConstructs fork was an initial exploration to estimate the scale and help establish early ROADMAPs and risk assesments. This effort is now being hosted and coordinated together with the Open Constructs foundation.
 
 Q: Can companies offer commercial support for CDK Terrain?
 
