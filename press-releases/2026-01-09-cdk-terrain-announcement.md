@@ -35,6 +35,24 @@ Q: What is the relationship between CDK Terrain and CDKTF?
 
 A: CDK Terrain is a community-driven fork of CDKTF, created with HashiCorp's blessing following their deprecation announcement. The project preserves the original codebase and commit history while enabling continued development under the Open Construct Foundation's stewardship.
 
+Q: What is the relationship between CDK Terrain and OpenTofu?
+A: OpenTofu is an independent, CNCF-hosted project focused on providing an open-source, Terraform-compatible CLI and ecosystem. CDK Terrain is governed by the Open Construct Foundation and is developed independently. 
+
+The two projects are not formally affiliated. However, the relationship is open and constructive. The OpenTofu team has offered its guidance and expertise and is a helpful resource for discussions around compatibility, workflows, and ecosystem considerations.
+
+Any interaction between CDK Terrain and OpenTofu is informal, community-driven, and non-exclusive. There are no commitments around feature prioritization, roadmap alignment, or long-term integration on either side.
+
+Q: Does CDK Terrain support OpenTofu?
+A: Yes. CDK Terrain is designed to remain compatible with both Terraform and OpenTofu.
+
+CDK Terrain synthesizes standard Terraform configuration, allowing users to choose their preferred execution engine. At present, users can run CDK Terrain–generated output with either Terraform or OpenTofu without special configuration or feature gaps compared to the last CDKTF release.
+
+One of the long-term goals of the CDK Terrain fork is to remove historical constraints that limited evolution in the original project, including slow adoption of newer Terraform features. Decisions about which features, versions, or execution engines to support will be guided by community needs, maintainer capacity, and ecosystem stability rather than fixed assumptions.
+
+The Open Construct Foundation intends to remain pragmatic and transparent in these decisions, with the goal of supporting both ecosystems where it is feasible and sustainable to do so.
+
+> CDK Terrain aims to remain execution-engine agnostic, enabling users to choose between Terraform and OpenTofu based on their operational and licensing preferences.
+
 Q: Who will maintain CDK Terrain?
 
 A: The Open Construct Foundation is actively forming a maintainer group consisting of experienced CDKTF users and contributors from the community. Maintainers will be selected based on their expertise, commitment, and alignment with the project's goals. The foundation provides oversight to ensure consistent governance and quality standards.
@@ -57,7 +75,7 @@ A: CDK Terrain will be licensed under the Mozilla Public License 2.0 (MPL 2.0), 
 
 Q: What is the development roadmap?
 
-A: The immediate focus is on establishing the project infrastructure, forming the maintainer group, and releasing an initial version that ensures compatibility with existing CDKTF projects. Subsequent releases will address bug fixes, security updates, and community-requested features. A detailed roadmap will be published once the maintainer group is established.
+A: The immediate focus is on establishing the project infrastructure, forming the maintainer group, and releasing an initial version that ensures compatibility with existing CDKTF projects. Subsequent releases will address bug fixes, security updates, and community-requested features. A detailed roadmap will be published once the maintainer group is established. All efforts are currently coordinated through the https://cdk.dev Slack workspace
 
 Q: How can I migrate my existing CDKTF project to CDK Terrain?
 
@@ -65,7 +83,7 @@ A: Migration will primarily involve updating package names and imports in your p
 
 Q: How can developers contribute to CDK Terrain?
 
-A: Developers can contribute by joining the community and help realise the project roadmap through collabarative and coordinated efforst. This will be crucial for establishing the new foundations for the CDK Terrain project. Join the #cdk-terrain channel on the cdk.dev Slack workspace to get started.
+A: Developers can contribute by joining the community and help realise the project roadmap through collabarative and coordinated efforts. This will be crucial for establishing the new foundations for the CDK Terrain project. Join the #cdk-terrain channel on the cdk.dev Slack workspace to get started.
 
 Q: Where can I find CDK Terrain documentation?
 
