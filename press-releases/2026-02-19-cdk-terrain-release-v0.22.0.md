@@ -1,6 +1,6 @@
 # Open Construct Foundation Announces First Release of CDK Terrain
 
-**Colorado, USA / Reichenbach, Germany — February 19, 2026** — The Open Construct Foundation (OCF) today announces the first community release of **CDK Terrain (cdktn)**, the open, community-governed continuation of the Cloud Development Kit for Terraform (CDKTF).
+**February 19, 2026** — The Open Construct Foundation (OCF) today announces the first community release of **CDK Terrain (cdktn)**, the open, community-governed continuation of the Cloud Development Kit for Terraform (CDKTF).
 
 This release marks the completion of the project's initial transition phase following HashiCorp's CDKTF deprecation announcement on December 10, 2025. Over the past two months, the community aligned on governance, naming, infrastructure, and release automation to ensure a stable and sustainable future for CDKTF users.
 
